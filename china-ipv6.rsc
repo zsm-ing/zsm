@@ -1,6 +1,6 @@
 ################################################################
-# 中国IPv6地址列表 - 自动生成 (2026-11-22)
-# 来源: APNIC | 条目数: 2047
+# 中国IPv6地址列表 - 自动生成 (2026-11-29)
+# 来源: APNIC | 条目数: 2046
 ################################################################
 /ipv6 firewall address-list remove [find where list="CN"]
 /ipv6 firewall address-list
@@ -81,7 +81,6 @@ add address=2001:df5:1440::/48 list=CN
 add address=2001:df5:2fc0::/48 list=CN
 add address=2001:df5:4740::/48 list=CN
 add address=2001:df5:4cc0::/48 list=CN
-add address=2001:df5:5f80::/48 list=CN
 add address=2001:df5:7800::/48 list=CN
 add address=2001:df6:40::/48 list=CN
 add address=2001:df6:100::/48 list=CN
@@ -89,7 +88,6 @@ add address=2001:df6:5d00::/48 list=CN
 add address=2001:df6:6800::/48 list=CN
 add address=2001:df6:f400::/48 list=CN
 add address=2001:df7:1480::/48 list=CN
-add address=2001:df7:2b80::/48 list=CN
 add address=2001:df7:6600::/48 list=CN
 add address=2001:df7:d940::/48 list=CN
 add address=2001:df7:e580::/48 list=CN
@@ -810,6 +808,7 @@ add address=2402:8180::/32 list=CN
 add address=2402:8260::/32 list=CN
 add address=2402:8300::/32 list=CN
 add address=2402:8380::/32 list=CN
+add address=2402:8420::/32 list=CN
 add address=2402:85c0::/32 list=CN
 add address=2402:8800::/32 list=CN
 add address=2402:8840::/32 list=CN
